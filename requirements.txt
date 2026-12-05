@@ -1,0 +1,3 @@
+sqlalchemy # database engine
+pydantic # type validation
+pandas # read queries / data visualization
