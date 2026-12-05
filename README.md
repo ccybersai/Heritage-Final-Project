@@ -36,6 +36,6 @@ Make sure Python 3 is installed. No extra packages are needed because the app us
 How To Launch:
 Open your terminal or command prompt and go to the folder where heritage_app.py is saved.
 
-Run the command: python heritage_app.py 
+Run the command: python3 -m streamlit run frontend.py
 
 Use the numbered menu in the terminal to add, view, search, update, or delete records, generate reports, or exit.
