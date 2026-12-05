@@ -44,3 +44,14 @@ INNER JOIN ITEM
   ON CONTRIBUTOR.Contributor_ID = ITEM.Contributor_ID
 INNER JOIN ORAL_HISTORY
   ON ITEM.Item_ID = ORAL_HISTORY.Item_ID;
+
+INSERT INTO CONTRIBUTOR (Contributor_ID, Name, Email, Address, Phone) VALUES
+(122, 'Asayaart Studio', 'asaya.wes@gmail.com', '223 James P. Brawley Dr SW, Atlanta, GA', '404-555-0122');
+
+SELECT * FROM CONTRIBUTOR WHERE Contributor_ID = 122;
+
+UPDATE CONTRIBUTOR
+SET Name = 'Brandon Bowman Archive'
+WHERE Contributor_ID = 101;
+
+SELECT Contributor_ID, Name FROM CONTRIBUTOR WHERE Contributor_ID = 101;
