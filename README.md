@@ -15,7 +15,7 @@ Heritage-Final-Project/
 ├── README.md
 ├── requirements.txt
 ```
-This project manages records for the Community Heritage Collections database across five tables: CONTRIBUTOR, ITEM, PHOTOGRAPH, ARTIFACT, and ORAL_HISTORY. Contributors can donate items across three categories (Photograph, Artifact, and Oral_History), each with category-specific details.
+This project manages records for the Community Heritage Collections database across five tables: CONTRIBUTOR, ITEM, PHOTOGRAPH, ARTIFACT, and ORAL_HISTORY. Contributors can donate items across three categories (Photograph, Artifact, and Oral_History).
 
 Files included: 
 heritage_collections_community.db - SQLite database containing the tables and sample records.
